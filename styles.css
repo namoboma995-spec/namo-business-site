@@ -160,4 +160,17 @@ body {
     object-fit: contain;
     object-position: center top;
   }
+}/* FIX: NAMO founder image */
+.hero-visual.founder-hero,
+.hero-visual.founder-hero img,
+img.founder-hero {
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+}
+
+.hero-visual.founder-hero {
+  overflow: visible !important;
 }
