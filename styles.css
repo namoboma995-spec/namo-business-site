@@ -126,4 +126,26 @@ body {
   .hero-grid {
     gap: 28px;
   }
+}/* แก้ภาพอาจารย์นโม ไม่ให้ถูกตัด */
+.founder img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center top;
+}
+
+.founder {
+  overflow: hidden;
+}
+
+@media (max-width: 560px) {
+  .founder img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center top;
+  }
 }
