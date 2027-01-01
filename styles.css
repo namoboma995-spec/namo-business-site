@@ -101,7 +101,19 @@ body {
   .article-list {
     grid-template-columns: 1fr;
   }
+/* ปรับภาพอาจารย์นโมให้เห็นศีรษะครบ */
+.founder {
+  height: auto !important;
+  overflow: visible !important;
+}
 
+.founder img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center top !important;
+}
   .itsbox {
     padding: 20px;
     gap: 20px;
